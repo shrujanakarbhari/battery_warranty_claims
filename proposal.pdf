@@ -1,76 +1,132 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%ASCII
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
-<<
-/BaseFont /Symbol /Name /F3 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<<
-/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Length 6869 >>
+stream
+0.949 0.545 0.169 rg 0 810 595 32 re f
+BT /F2 22 Tf 0.078 0.137 0.247 rg 44 780 Td (Backend architecture proposal) Tj ET
+BT /F1 9 Tf 0.431 0.486 0.565 rg 44 762 Td (A pragmatic, secure foundation for the battery warranty claims workflow) Tj ET
+0.078 0.137 0.247 rg 44 691 507 54 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 57 725 Td (RECOMMENDATION) Tj ET
+BT /F1 8 Tf 1.000 1.000 1.000 rg 57 710 Td (Azure App Service + Azure Database for PostgreSQL + Azure Blob Storage) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 317 725 Td (WHY THIS FITS) Tj ET
+BT /F1 7.3 Tf 1.000 1.000 1.000 rg 317 710 Td (Fixed claim stages benefit from relational) Tj ET
+BT /F1 7.3 Tf 1.000 1.000 1.000 rg 317 700 Td (constraints, transactional updates and an) Tj ET
+BT /F1 7.3 Tf 1.000 1.000 1.000 rg 317 690 Td (auditable history.) Tj ET
+BT /F2 10 Tf 0.078 0.137 0.247 rg 44 667 Td (01  DATABASE & HOSTING) Tj ET
+BT /F1 8.1 Tf 0.149 0.204 0.286 rg 44 649 Td (Host a REST API on Azure App Service and use Azure Database for PostgreSQL - Flexible Server. Managed) Tj ET
+BT /F1 8.1 Tf 0.149 0.204 0.286 rg 44 638 Td (hosting simplifies deployment, patching, backups, monitoring and scaling. Store inspection photos and) Tj ET
+BT /F1 8.1 Tf 0.149 0.204 0.286 rg 44 627 Td (documents in Azure Blob Storage, not database blobs.) Tj ET
+BT /F2 10 Tf 0.078 0.137 0.247 rg 44 600 Td (02  DATA MODEL) Tj ET
+0.933 0.949 0.969 rg 44 580 507 17 re f
+BT /F2 7.3 Tf 0.078 0.137 0.247 rg 52 586 Td (TABLE) Tj ET
+BT /F2 7.3 Tf 0.078 0.137 0.247 rg 145 586 Td (KEY FIELDS) Tj ET
+BT /F2 7.3 Tf 0.078 0.137 0.247 rg 413 586 Td (PURPOSE) Tj ET
+1.000 1.000 1.000 rg 44 554 507 26 re f
+0.890 0.910 0.937 RG 0.6 w 44 554 507 26 re S
+BT /F2 7 Tf 0.078 0.137 0.247 rg 52 569 Td (claims) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 145 570 Td (id \(UUID, PK\), claim_no \(unique\), serial \(indexed\),) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 145 561.8 Td (model, city, submitted_at, status, updated_at) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 413 570 Td (Current claim and status) Tj ET
+0.969 0.976 0.984 rg 44 528 507 26 re f
+0.890 0.910 0.937 RG 0.6 w 44 528 507 26 re S
+BT /F2 7 Tf 0.078 0.137 0.247 rg 52 543 Td (claim_events) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 145 544 Td (id, claim_id \(FK\), from_status, to_status, note,) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 145 535.8 Td (changed_by, created_at) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 413 544 Td (Append-only change history) Tj ET
+1.000 1.000 1.000 rg 44 502 507 26 re f
+0.890 0.910 0.937 RG 0.6 w 44 502 507 26 re S
+BT /F2 7 Tf 0.078 0.137 0.247 rg 52 517 Td (users) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 145 518 Td (id, name, email \(unique\), identity subject, role,) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 145 509.8 Td (is_active) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 413 518 Td (Staff identity and role) Tj ET
+0.969 0.976 0.984 rg 44 476 507 26 re f
+0.890 0.910 0.937 RG 0.6 w 44 476 507 26 re S
+BT /F2 7 Tf 0.078 0.137 0.247 rg 52 491 Td (claim_attachments) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 145 492 Td (id, claim_id, blob_key, file_name, content_type,) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 145 483.8 Td (uploaded_by) Tj ET
+BT /F1 6.5 Tf 0.149 0.204 0.286 rg 413 492 Td (Attachment metadata) Tj ET
+BT /F1 7 Tf 0.431 0.486 0.565 rg 44 463 Td (Index claim_no, serial, status and submitted_at. Constrain status values and claim numbers. Update a claim and) Tj ET
+BT /F1 7 Tf 0.431 0.486 0.565 rg 44 454 Td (insert its event in one transaction.) Tj ET
+BT /F2 10 Tf 0.078 0.137 0.247 rg 44 431 Td (03  ACCESS & WORKFLOW) Tj ET
+0.933 0.953 0.980 rg 44 365 250 42 re f
+0.890 0.910 0.937 RG 0.6 w 44 365 250 42 re S
+BT /F2 7.6 Tf 0.078 0.137 0.247 rg 54 392 Td (CLAIMS VIEWER) Tj ET
+BT /F1 6.8 Tf 0.149 0.204 0.286 rg 54 378 Td (View and search claims, status and history.) Tj ET
+1.000 0.961 0.914 rg 301 365 250 42 re f
+0.890 0.910 0.937 RG 0.6 w 301 365 250 42 re S
+BT /F2 7.6 Tf 0.078 0.137 0.247 rg 311 392 Td (INSPECTOR) Tj ET
+BT /F1 6.8 Tf 0.149 0.204 0.286 rg 311 378 Td (Move NEW to INSPECTION; add notes and) Tj ET
+BT /F1 6.8 Tf 0.149 0.204 0.286 rg 311 370 Td (files.) Tj ET
+0.918 0.961 0.937 rg 44 316 250 42 re f
+0.890 0.910 0.937 RG 0.6 w 44 316 250 42 re S
+BT /F2 7.6 Tf 0.078 0.137 0.247 rg 54 343 Td (CLAIMS APPROVER) Tj ET
+BT /F1 6.8 Tf 0.149 0.204 0.286 rg 54 329 Td (Decide APPROVED or REJECTED after) Tj ET
+BT /F1 6.8 Tf 0.149 0.204 0.286 rg 54 321 Td (inspection.) Tj ET
+0.969 0.973 0.980 rg 301 316 250 42 re f
+0.890 0.910 0.937 RG 0.6 w 301 316 250 42 re S
+BT /F2 7.6 Tf 0.078 0.137 0.247 rg 311 343 Td (ADMINISTRATOR) Tj ET
+BT /F1 6.8 Tf 0.149 0.204 0.286 rg 311 329 Td (Manage staff roles and audit all claims.) Tj ET
+BT /F1 7 Tf 0.149 0.204 0.286 rg 44 298 Td (Authenticate with Microsoft Entra ID \(or OIDC\) and enforce permissions in the API. Validate NEW -> INSPECTION ->) Tj ET
+BT /F1 7 Tf 0.149 0.204 0.286 rg 44 289 Td (APPROVED / REJECTED. Record actor and timestamp; reject stale updates. Use HTTPS, least privilege, input) Tj ET
+BT /F1 7 Tf 0.149 0.204 0.286 rg 44 280 Td (validation, secret management, rate limits, audit logs and tested backups.) Tj ET
+BT /F2 10 Tf 0.078 0.137 0.247 rg 44 236 Td (REQUEST FLOW) Tj ET
+0.933 0.953 0.980 rg 44 190 135 36 re f
+0.890 0.910 0.937 RG 0.6 w 44 190 135 36 re S
+BT /F2 7.1 Tf 0.078 0.137 0.247 rg 52 212 Td (STAFF BROWSER) Tj ET
+BT /F1 6.6 Tf 0.149 0.204 0.286 rg 52 199 Td (Search + claim actions) Tj ET
+1.000 0.953 0.906 rg 230 190 135 36 re f
+0.890 0.910 0.937 RG 0.6 w 230 190 135 36 re S
+BT /F2 7.1 Tf 0.078 0.137 0.247 rg 238 212 Td (HTTPS REST API) Tj ET
+BT /F1 6.6 Tf 0.149 0.204 0.286 rg 238 199 Td (Azure App Service) Tj ET
+0.918 0.961 0.937 rg 416 190 135 36 re f
+0.890 0.910 0.937 RG 0.6 w 416 190 135 36 re S
+BT /F2 7.1 Tf 0.078 0.137 0.247 rg 424 212 Td (POSTGRESQL) Tj ET
+BT /F1 6.6 Tf 0.149 0.204 0.286 rg 424 199 Td (Claims + audit events) Tj ET
+BT /F2 13 Tf 0.431 0.486 0.565 rg 192 204 Td (->) Tj ET
+BT /F2 13 Tf 0.431 0.486 0.565 rg 378 204 Td (->) Tj ET
+BT /F1 6.8 Tf 0.431 0.486 0.565 rg 44 176 Td (Attachments: API -> Azure Blob Storage. Example endpoints: GET /api/claims?status=NEW&search=MB12 and PATCH) Tj ET
+BT /F1 6.8 Tf 0.431 0.486 0.565 rg 44 167 Td (/api/claims/{id}/status \(authorized transition + version check\).) Tj ET
+1.000 0.969 0.937 rg 44 108 507 43 re f
+0.961 0.847 0.737 RG 0.6 w 44 108 507 43 re S
+BT /F2 7.5 Tf 0.078 0.137 0.247 rg 55 135 Td (ROLLOUT) Tj ET
+BT /F1 7 Tf 0.149 0.204 0.286 rg 105 135 Td (Phase 1: authentication, claims list/detail, transition validation and event history. Phase 2:) Tj ET
+BT /F1 7 Tf 0.149 0.204 0.286 rg 105 126 Td (attachments, notifications, reporting and operational dashboards.) Tj ET
+0.078 0.137 0.247 rg 0 0 595 28 re f
+BT /F1 7 Tf 1.000 1.000 1.000 rg 44 11 Td (MEGAMP  /  ENGINEERING PROPOSAL) Tj ET
+BT /F1 7 Tf 1.000 1.000 1.000 rg 410 11 Td (BATTERY WARRANTY CLAIMS) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
-endobj
-8 0 obj
-<<
-/Author (Megamp) /CreationDate (D:20261210133204+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261210133204+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Megamp - Battery Warranty Claims Backend Proposal) /Trapped /False
->>
-endobj
-9 0 obj
-<<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
->>
-endobj
-10 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3494
->>
-stream
-Gb!#^>Ar9+&q9;QR&>YMFVmu"[9+D.M3E2M`/a4A-kILt,W\u,M^un@ZNo[.T-5Z*Z6SISr,B*s=qZVOE3A(,90pBY<;c,P!!b=45Gg\GR*C3I7#0G,qQg^I4qL5.'GZFt)iA,-Tr)\,(8Q-r@[q57.T(:\"iE'NC)J?pLY01QW/rd%s7q3oQE=p:k@p5s(dM'V;@KInYH0*d-F""KF,Ggq%/rPuJi/I-AljrM='D-1TL;X7;[$nJ"h-kA#WcVsPMXt0?lu%kIPNnOpEtUb',XM7j3b4mr!9VN0`,p,.:&ji1$Rgm#JJfl5PYdj]ud'o55PhF_qs<f>$Kqej]$5p'5H8M.EaQ)Tc#o6Q]&+S%^l6Md.iq(a""$P+'99@m2WXm:DWicVVWN<R?t*R8BWhm-CGfj0[e1&U"*:34u>n7U2s$Q.u&nnQqpg]M'8:\.!J#q"r5qcE,52#Eq@*46H2.5bWK%I5(6(4HqY\j0R.Qce;a&in3T'i13c@<TCXa^GQkjN6VsI+kBDQOe?k'%@i#9ob*LeLNe[kqd>4gV)XN;^Bk*$&GAUhh&Z8SYj"E@2!CuRc+X(Sn&W*-R:n'/fdWV<?koYr2cMH]o^"He8/l#^j1RCD*pCETsDn1NM9CDtD_'b?%NniF'FYbB*3DQmX/nNLi@5WKF-F]g"44?;XQ*=<:Wd<W8mlSP>l$&Mc%]42-Qqa&F!V>5.o;/<-%-Gc\oKibk/8"JrcX<=k&ILZ8(?1),-#o6KD@ku6([rTn>Ybi07p7LlSlc1L\,.#tPolYaE7%+9iFsB*_dWSbs*qE0_rP?F&(0)T`-Vd=+s>E*P`=!]S[(`6ZkQBb[<12-UDA.lqAM4FE,l_UiW0il[6c*cJa0(8i1eIT9NrkK3l)KeW!FqX&Srt$l<1\Q=0j.M]%qq1UJO59m2bhrIJ<n>8(/?1d?e.ke9#.XF.m>:6oh::hk;kQ@L>T'9K"B_!L<]-#fZU!71TA7ZH*JBR.R:4k`#gtiMJ;![9Vak9<AZ3TFa#h6J#t?gZEg/E#c1@!B3?Z1eXIDb\-^O<#BAphD=DgQ-FKtg_eps%%i-j%'h!ZU>n@fc^&#1(pQ'h_C`e+eIl.ul/iiYj1?p38K?Ytpaf1&H#AGa"F(&W&B*7b#u?07,0?$bhbUm"?S'+"[e'&d!qd+&5>nuM3DNBQ)>L%MDK/k2jG)EtTULO3a(dP9W`92*:R/<2:R)q:q$AX/Rk1(hNr$Y[feX>K^:U01s.I:nc3E.!MH3@roEeV3Qq4ECW*G8b'QSF(i%)uu9,nukWbI2Zl4Ym#gJ+_aI)/:X(Y0CebnH]app5h)"P\4&f'H:M((kN7&PBqP1[MS#b<ZU')D8e*mCr;/@l!?\O/B%+C5,0!NWs^8kP0(LfQ6qO'aUd3eP\pEDV@EdqjnELgL<s8]j@#*8W!GT%2Bp+U,k3!3sIlRG:kNR7pQs]^&HZLT\q.lnFJ+>I]XIeLiG)`\9Qg9@\4fci8:9IB-G\.q'-NRDPJ?#R=F8ZlO]<BDSEu4kVFm50Zr4Ibfu:f-fG.T^;[&a3UhkYlh::/hE(Ah.SVYA((_m*?BY.?649+6_^'Q79$H*?qhEquE<!5dhnSOlNL*6Q\j$s6kD8T(<*,YjO-i<POtYVcY#&3!]%<lrB07D$^k-;SM8Mj)K8<qKAWY+:KpOt=loh7&">TUFFG;IpI>+u`^L)W!@Q-UoYfI9j%AsV^ZlJ^%mX.517W]eJ6DP$q)\13_g"Vb!1S1MT4.i^e',?(RTICQP4f9W:LOS@I\a(iAf/_GE2h&cQ\cQg+r+,"Ho,qR&;N"XKjiGkErjZK$oS&.f^Vd="_s\Jd>n.AK%'H?t_/Wrr/4qhT;5hAeMrNBHNk[?gnp3kDood7"[9AL'^8bpP'/gYDon<sheOK&1*"_>82C./&6%R-mKAsQa'L8_5*IjE.pdnWskGNW/o:m1&C57jO0BIFoM5WMG5;h0b[Vk=t.1#qIK\uBLOBF^+oiRXMb8fCk18%<q[B*-]Yj;FU,kl2d.S>.-Q&9Z%YG,50P6<L,C<&A3IclAdnusqUhIR7dO4QB`>dZmZ[I1m^C),P]LdA#r/iuG&#^0'OCX>.*lqaN]>[NI;?]Tu;X*-,=rg.497&u]"!Vi-tGW"D4?JjE8Z>iC_fMO&UU9K>$E^!FC+3JKZID?oh"a&9fqM#+#<Z#b!(>Zk;.se&p<4'86>pe+P*O7hiQ$(Nnnl^"Zi4OPn3!TZNdrGDLGPf+)Mk7cT:=7!`kDsf3D6S15Ap:dZPP[g8+!HC4)>(r/allt/#V]dbqL9aYq!?:IQI`VR?ReGO&okZQp,b<+c]<Z;i,PJ[pnErR!_3PWF%h[DOUX\9h'-Q!mn5i6OaMi6e=sHtIoZ?E;)[U0NMSJCPtG_T8lXW2Je]<Dnthf2RLV0t+f;C\XW^EfYtQ_T[e8bO)jd#-kf`g+jU2RJ4<CFWJ_V;uHi[l2QR5ijc_2GU11>-TfFr+>1cRP/r^cN/Jd.:PP,2$;n`!<NXS>LVD`f03bmaaer:q..C\#8gi:dPcY*Na'ECVQDBq(OU=uFMuic:jW[VqdBH-h#*F@o'W[+EUWNHc]\f#im]PZ"mT9&jJ&GiQX/q/Nr@iaBibR[.U%N5=ap2P,(86r2&$Q>(<!i!Nb_!6>2a`3i:]EeoBiaC\lm03:0h9/-X`BL\=lkK,Enb`"?Shh9+BGg;M/A&tqh.9T,p)/#4)iFZ&uD./lacD<Pg-E*pZ_%&MVPQ&NID\54+:!:d]>H_sO2#n*9d?+`o$#&C"s%N`uR7+l=]8+^DLMfhg(q*^H;\M0uFLuf2EJh@/a5lEc_N("`@I]"7Ar<RR622qqWNT(P-8Yc=7H/NhMSZSmoc-erc?dOOE%i/8:&>SI;gImYPOtacOGRf$?6<Uo&lPB-FZ[u.GLT@KDg:Qe:a8K--$?RF5mc_UDCF)!C;-!I/BSZdR$qUd+%]%&*GLPGP1"S3SXlF8/r"-J'p.NU&V=3`=>+<(X2s!5YLuOoe+AXD>^kPTf+lu-TOEhkCL]9b'c5KSdrD3JX>GpfQRXchR_EM'H>MM9!>?%hre>Eh5--T#es@j@8k&c%m8f1>,0!G:^&:tE21qgRG6Gp4'pRi>@uJZ;Bi\IJ^6lq)FrGjN(P\UD2eHYq^F])F$,<VA>ct+DH_'d`"M;ib?_YboaYMs2"<iB$o8!7+`QV\%#?9MkQD`677E<*piG"RFCWl2H47N9V0DF+*kIQ<1HBG#>5F@s0eJj=&^e]LUTAqBi(<lZ4=R-\N&Kr=JPUA$ch(B!^f#\*309Q:q4kW:;/)Y5T7=4%eN@E*)<?X(7%>U_%fs]PQ$\"F65BF&-!`sr5MLW&I@dUGhZeQ#,DI'>Z+=/imHOj\!>-+`QY#g%Gq&R\;%Ic5db9Y?UX5!i?YIjIg+FH+Pga6q(5?GR`pq`9TQ!!?;BU44R/1X>BVR6n6A!j43iL7%u1mA+u35C=L!e2gg.0~>endstream
+<< /Title (Megamp Backend Architecture Proposal) /Author (Megamp) >>
 endobj
 xref
-0 11
+0 8
 0000000000 65535 f 
-0000000061 00000 n 
+0000000016 00000 n 
+0000000065 00000 n 
 0000000122 00000 n 
-0000000229 00000 n 
-0000000341 00000 n 
-0000000418 00000 n 
-0000000523 00000 n 
-0000000727 00000 n 
-0000000795 00000 n 
-0000001104 00000 n 
-0000001163 00000 n 
+0000000258 00000 n 
+0000000328 00000 n 
+0000000403 00000 n 
+0000007323 00000 n 
 trailer
-<<
-/ID [=!DD
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+7407
+%%EOF
