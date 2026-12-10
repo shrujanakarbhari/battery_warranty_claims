@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#13233f"><meta name="description" content="Megamp battery warranty claims dashboard">
+<title>Warranty Claims · Megamp</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" aria-label="Main navigation">
+<a class="brand" href="#" aria-label="Megamp home"><span class="brand-mark">M</span><span class="brand-copy"><strong>megamp</strong><small>ENERGY SYSTEMS</small></span></a>
+<div class="workspace-label">WORKSPACE</div><a class="nav-item active" href="#dashboard"><span class="nav-icon">▦</span><span>Claims overview</span></a>
+<div class="sidebar-bottom"><div class="help-card"><span class="help-icon">?</span><strong>Need a hand?</strong><p>Get help with warranty workflows.</p><a href="mailto:support@megamp.example">Contact support ↗</a></div><div class="profile"><div class="avatar">AS</div><div><strong>Alex Smith</strong><small>Claims administrator</small></div><span class="profile-more">•••</span></div></div>
+</aside>
+<main id="dashboard" class="main-content">
+<header class="topbar"><div class="breadcrumbs"><span>Workspace</span><b>/</b><strong>Claims overview</strong></div><div class="top-actions"><span class="today-label" id="todayLabel"></span><span class="top-avatar">AS</span></div></header>
+<section class="page-heading"><div><div class="eyebrow">WARRANTY MANAGEMENT</div><h1>Claims overview</h1><p class="subtitle">Track, review and manage battery warranty claims in one place.</p></div><div class="heading-actions"><button class="button button-secondary" id="resetButton" type="button">↻ <span>Reset sample data</span></button></div></section>
+<section class="stat-grid" aria-label="Claim summary">
+<article class="stat-card"><div class="stat-top"><span class="stat-label">Total claims</span><span class="stat-icon total-icon">▤</span></div><div class="stat-number" id="totalCount">15</div><div class="stat-foot"><i class="dot dot-navy"></i> All warranty claims</div></article>
+<article class="stat-card"><div class="stat-top"><span class="stat-label">New</span><span class="stat-icon new-icon">✳</span></div><div class="stat-number" id="newCount">0</div><div class="stat-foot"><i class="dot dot-blue"></i> Awaiting inspection</div></article>
+<article class="stat-card"><div class="stat-top"><span class="stat-label">Inspection</span><span class="stat-icon inspect-icon">⌕</span></div><div class="stat-number" id="inspectionCount">0</div><div class="stat-foot"><i class="dot dot-amber"></i> Under assessment</div></article>
+<article class="stat-card"><div class="stat-top"><span class="stat-label">Approved</span><span class="stat-icon approved-icon">✓</span></div><div class="stat-number" id="approvedCount">0</div><div class="stat-foot"><i class="dot dot-green"></i> Claim accepted</div></article>
+<article class="stat-card"><div class="stat-top"><span class="stat-label">Rejected</span><span class="stat-icon rejected-icon">×</span></div><div class="stat-number" id="rejectedCount">0</div><div class="stat-foot"><i class="dot dot-red"></i> Claim declined</div></article>
+</section>
+<section class="workflow-card"><div class="workflow-copy"><strong>Claim workflow</strong><span>Every claim follows a simple review process.</span></div><div class="workflow"><div class="workflow-step"><span class="step-number step-blue">1</span><span><strong>New</strong><small>Claim received</small></span></div><span class="workflow-arrow">→</span><div class="workflow-step"><span class="step-number step-amber">2</span><span><strong>Inspection</strong><small>Being assessed</small></span></div><span class="workflow-arrow">→</span><div class="workflow-step"><span class="step-number step-final">3</span><span><strong>Decision</strong><small>Approved or rejected</small></span></div></div></section>
+<section class="claims-panel"><div class="panel-heading"><div><h2>Warranty claims</h2><p>View and update all submitted battery claims.</p></div><span class="record-count" id="recordCount">15 records</span></div>
+<div class="toolbar"><label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search claim number or serial..." autocomplete="off"><kbd>⌘ K</kbd></label><label class="filter-wrap"><span class="filter-label">Status</span><select id="statusFilter" aria-label="Filter claims by status"><option value="All">All statuses</option><option>New</option><option>Inspection</option><option>Approved</option><option>Rejected</option></select></label></div>
+<div class="table-wrap"><table><thead><tr><th>CLAIM NUMBER</th><th>BATTERY SERIAL</th><th>MODEL</th><th>CITY</th><th>DATE SUBMITTED</th><th>STATUS</th><th class="action-heading">ACTION</th></tr></thead><tbody id="claimsBody"></tbody></table><div class="empty-state" id="emptyState" hidden><span>⌕</span><strong>No claims found</strong><p>Try another claim number, serial number or status.</p><button id="clearFilters" class="text-button" type="button">Clear filters</button></div></div>
+<footer class="table-footer"><span id="showingText">Showing 1–15 of 15 claims</span><span class="footer-note">Sample data · Changes stay in this browser session</span></footer></section>
+<footer class="app-footer"><span>© 2026 Megamp Energy Systems</span><span>Warranty claims dashboard <b>·</b> Demo environment</span></footer>
+</main></div><div class="toast" id="toast" role="status" aria-live="polite"></div><script src="app.js"></script>
+</body></html>
